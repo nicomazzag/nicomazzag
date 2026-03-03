@@ -12,8 +12,14 @@ I am a 4th-year System Engineering student at the National Technological Univers
 * **Impact:** Reduced order errors and enhanced customer experience by automating the waitstaff-to-kitchen pipeline.
 
 ### Technical Toolkit
+* **Languages:** HTML, CSS, Javascript, Typescript, Structured Query Language (SQL), 
+* **Substantial Tools Used:** React, NodeJS, Postgre SQL, Prisma, Web Sockets (socket.io), Domain Driven Design (DDD), TailWind CSS, Material UI, User Stories.
+
+---
+
+### My Entire Technical Knowledge
 * **Languages:** Python, PHP, HTML, CSS, Javascript, Typescript, Structured Query Language (SQL), 
-* **Technical Knowledge:** React, React Native, NodeJS, Postgre SQL, Prisma, Web Sockets (socket.io), Domain Driven Design (DDD), User Stories, Axure (Prototypes) and so on.
+* **Technical Knowledge:** React, React Native, NodeJS, Postgre SQL, Prisma, Web Sockets (socket.io), Domain Driven Design (DDD), TailWind CSS, Material UI, User Stories, Axure (Prototypes) and so on.
 * **Soft Skills:** Team Leadership (Project Management), Problem Solving, and Extreme Organization.
 
 ---
